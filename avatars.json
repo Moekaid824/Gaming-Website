@@ -1,0 +1,14 @@
+[
+  {"name":"Spider-Man","id":1817070,"x":148,"y":20,"size":40},
+  {"name":"Batman","id":208650,"x":149,"y":26,"size":50},
+  {"name":"Lara Croft","id":391220,"x":156,"y":34,"size":64},
+  {"name":"Sonic","id":584400,"x":127,"y":32,"size":56},
+  {"name":"Arthur Morgan","id":1174180,"x":149,"y":21,"size":42},
+  {"name":"Faith Connors","id":17410,"x":28,"y":33,"size":56},
+  {"name":"Miles Morales","id":1817190,"x":131,"y":23,"size":43},
+  {"name":"Doom Slayer","id":379720,"x":152,"y":22,"size":44},
+  {"name":"Luke","id":1364780,"x":126,"y":29,"size":58},
+  {"name":"Aloy","id":1151640,"x":154,"y":20,"size":40},
+  {"name":"Vault Boy","id":377160,"x":156,"y":43,"size":83},
+  {"name":"Sith Trooper","id":1237950,"x":99,"y":55,"size":69}
+]
